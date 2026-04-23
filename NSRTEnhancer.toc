@@ -1,0 +1,20 @@
+## Interface: 120000, 120001, 120005
+## Title: NSRT Enhancer
+## Notes: Enhancements for Northern Sky Raid Tools. Greys past reminders, highlights the next one, shows an On Deck queue of upcoming cooldowns, overrides TTS voices per reminder source, and flashes the screen when DBM announces an ability on you.
+## Version: @project-version@
+## Author: Elyoyo
+## Dependencies: NorthernSkyRaidTools
+## OptionalDeps: DBM-Core
+## DefaultState: Enable
+## SavedVariables: NSRTEnhancerDB
+## Category-enUS: Raid
+## X-Curse-Project-ID:
+## X-Wago-ID:
+## X-WoWI-ID:
+
+Core.lua
+PastReminders.lua
+OnDeck.lua
+Voice.lua
+OnYou.lua
+GUI.lua

@@ -1,0 +1,16 @@
+package-as: NSRTEnhancer
+
+enable-nolib-creation: no
+enable-toc-creation: no
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - .github
+  - .gitignore
+  - .pkgmeta
+  - README.md
+  - LICENSE
+  - CHANGELOG.md
